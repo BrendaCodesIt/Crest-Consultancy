@@ -1607,6 +1607,11 @@ footer {
     color: var(--text-secondary);
 }
 
+.footer-bottom .demo-notice {
+    margin-top: 8px;
+    font-weight: 600;
+}
+
 .whatsapp-link {
     color: #25D366 !important;
 }
